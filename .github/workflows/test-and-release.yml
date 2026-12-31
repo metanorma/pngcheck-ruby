@@ -329,7 +329,7 @@ jobs:
         name: pkg
         path: pkg
 
-    - uses: actions-mn/gem-release@main
+    - uses: actions-mn/gem-release@v1
       with:
         api-key: ${{ secrets.METANORMA_CI_RUBYGEMS_API_KEY }}
         release-command: |
